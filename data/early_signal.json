@@ -1,41 +1,70 @@
 [
   {
-    "topic": "Anthropic",
+    "topic": "OpenAI",
     "type": "AI",
-    "mentions": 9,
-    "trusted_mentions": 4,
+    "mentions": 6,
+    "trusted_mentions": 2,
     "community_hits": 1,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 1,
-    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "resonance_score": 0.9,
+    "first_seen_at": "2026-12-01T16:30:00.000Z",
     "sources": [
-      "Anthropic Newsroom",
       "Bloomberg",
       "Hacker News",
-      "SemiAnalysis",
-      "The Block"
+      "OpenAI News"
     ]
   },
   {
-    "topic": "OpenAI",
+    "topic": "科技",
+    "type": "OTHER",
+    "mentions": 5,
+    "trusted_mentions": 2,
+    "community_hits": 3,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.9,
+    "first_seen_at": "2026-12-03T21:25:26.000Z",
+    "sources": [
+      "Hacker News",
+      "Karpathy",
+      "NYT"
+    ]
+  },
+  {
+    "topic": "Anthropic",
     "type": "AI",
-    "mentions": 4,
+    "mentions": 6,
     "trusted_mentions": 2,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.68,
-    "first_seen_at": "2026-12-01T16:30:00.000Z",
+    "first_seen_at": "2026-11-18T22:07:41.000Z",
     "sources": [
-      "NYT",
-      "OpenAI News"
+      "Anthropic Newsroom",
+      "SemiAnalysis"
+    ]
+  },
+  {
+    "topic": "New",
+    "type": "OTHER",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.68,
+    "first_seen_at": "2026-12-03T17:38:36.000Z",
+    "sources": [
+      "Karpathy",
+      "NYT"
     ]
   },
   {
     "topic": "Bitcoin",
     "type": "CRYPTO",
-    "mentions": 9,
+    "mentions": 7,
     "trusted_mentions": 3,
     "community_hits": 0,
     "ranking_change": false,
@@ -76,21 +105,6 @@
     "sources": [
       "Anthropic Newsroom",
       "Claude Notes"
-    ]
-  },
-  {
-    "topic": "Kalshi",
-    "type": "CRYPTO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-02T20:58:16.000Z",
-    "sources": [
-      "Bloomberg",
-      "The Block"
     ]
   },
   {

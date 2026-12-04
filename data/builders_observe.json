@@ -1,5 +1,33 @@
 [
   {
+    "fetch_time": 1796368621,
+    "count": 2,
+    "titles": [
+      "GitHub 热门工具：superpowers",
+      "OpenClaw 正式版更新 2026.12.2"
+    ],
+    "items": [
+      {
+        "id": "fa06b8f9ade60a0f",
+        "title": "GitHub 热门工具：superpowers",
+        "topic": "TECH",
+        "source": "GitHub Trending",
+        "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
+        "action_hint": "看 repo。",
+        "urgency": "medium"
+      },
+      {
+        "id": "111c2973ddefce05",
+        "title": "OpenClaw 正式版更新 2026.12.2",
+        "topic": "OPENCLAW",
+        "source": "OpenClaw GitHub",
+        "meaning": "工具能力边界变了，值得更新判断。",
+        "action_hint": "看 release notes。",
+        "urgency": "high"
+      }
+    ]
+  },
+  {
     "fetch_time": 1796295193,
     "count": 2,
     "titles": [
@@ -38,34 +66,6 @@
       {
         "id": "62df88ed3bee1255",
         "title": "OpenClaw 正式版更新 2026.12.1",
-        "topic": "OPENCLAW",
-        "source": "OpenClaw GitHub",
-        "meaning": "工具能力边界变了，值得更新判断。",
-        "action_hint": "看 release notes。",
-        "urgency": "high"
-      },
-      {
-        "id": "fa06b8f9ade60a0f",
-        "title": "GitHub 热门工具：superpowers",
-        "topic": "TECH",
-        "source": "GitHub Trending",
-        "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
-        "action_hint": "看 repo。",
-        "urgency": "medium"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1796122894,
-    "count": 2,
-    "titles": [
-      "OpenClaw 测试版更新 2026.12.1 Beta 3",
-      "GitHub 热门工具：superpowers"
-    ],
-    "items": [
-      {
-        "id": "4f167888afda0293",
-        "title": "OpenClaw 测试版更新 2026.12.1 Beta 3",
         "topic": "OPENCLAW",
         "source": "OpenClaw GitHub",
         "meaning": "工具能力边界变了，值得更新判断。",
