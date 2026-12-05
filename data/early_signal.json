@@ -2,19 +2,34 @@
   {
     "topic": "Bitcoin",
     "type": "CRYPTO",
-    "mentions": 14,
+    "mentions": 11,
     "trusted_mentions": 4,
-    "community_hits": 1,
+    "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 1,
+    "resonance_score": 0.78,
     "first_seen_at": "2026-11-27T14:24:21.000Z",
     "sources": [
       "Bloomberg",
       "GitHub Trending",
-      "Hacker News",
       "The Block",
       "The Defiant"
+    ]
+  },
+  {
+    "topic": "Claude",
+    "type": "AI",
+    "mentions": 3,
+    "trusted_mentions": 2,
+    "community_hits": 1,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.73,
+    "first_seen_at": "2026-11-22T22:49:25.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Claude Notes",
+      "Hacker News"
     ]
   },
   {
@@ -33,18 +48,18 @@
     ]
   },
   {
-    "topic": "Claude",
+    "topic": "OpenAI",
     "type": "AI",
-    "mentions": 3,
+    "mentions": 4,
     "trusted_mentions": 1,
-    "community_hits": 1,
+    "community_hits": 3,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.68,
-    "first_seen_at": "2026-11-22T22:49:25.000Z",
+    "first_seen_at": "2026-12-03T14:00:00.000Z",
     "sources": [
-      "Claude Notes",
-      "Hacker News"
+      "Hacker News",
+      "OpenAI News"
     ]
   },
   {
@@ -75,36 +90,6 @@
     "sources": [
       "PlayStation Blog",
       "Sony Interactive"
-    ]
-  },
-  {
-    "topic": "Nvidia",
-    "type": "OTHER",
-    "mentions": 3,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-04T10:04:12.000Z",
-    "sources": [
-      "Bloomberg",
-      "NYT"
-    ]
-  },
-  {
-    "topic": "Joint",
-    "type": "AI",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 0.91,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-02T08:00:00.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "OpenAI News"
     ]
   }
 ]
