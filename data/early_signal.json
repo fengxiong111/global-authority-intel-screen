@@ -1,65 +1,36 @@
 [
   {
-    "topic": "Bitcoin",
-    "type": "CRYPTO",
-    "mentions": 11,
-    "trusted_mentions": 4,
+    "topic": "Anthropic",
+    "type": "AI",
+    "mentions": 9,
+    "trusted_mentions": 5,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.78,
-    "first_seen_at": "2026-11-27T14:24:21.000Z",
+    "resonance_score": 0.83,
+    "first_seen_at": "2026-11-18T22:07:41.000Z",
     "sources": [
+      "Anthropic Newsroom",
       "Bloomberg",
-      "GitHub Trending",
-      "The Block",
+      "OpenAI News",
+      "SemiAnalysis",
       "The Defiant"
     ]
   },
   {
-    "topic": "Claude",
-    "type": "AI",
-    "mentions": 3,
-    "trusted_mentions": 2,
-    "community_hits": 1,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.73,
-    "first_seen_at": "2026-11-22T22:49:25.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Claude Notes",
-      "Hacker News"
-    ]
-  },
-  {
-    "topic": "Anthropic",
-    "type": "AI",
-    "mentions": 6,
-    "trusted_mentions": 2,
+    "topic": "bitcoin",
+    "type": "CRYPTO",
+    "mentions": 9,
+    "trusted_mentions": 3,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.68,
-    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "resonance_score": 0.73,
+    "first_seen_at": "2026-11-27T14:24:21.000Z",
     "sources": [
-      "Anthropic Newsroom",
-      "SemiAnalysis"
-    ]
-  },
-  {
-    "topic": "OpenAI",
-    "type": "AI",
-    "mentions": 4,
-    "trusted_mentions": 1,
-    "community_hits": 3,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.68,
-    "first_seen_at": "2026-12-03T14:00:00.000Z",
-    "sources": [
-      "Hacker News",
-      "OpenAI News"
+      "GitHub Trending",
+      "The Block",
+      "The Defiant"
     ]
   },
   {
@@ -78,13 +49,43 @@
     ]
   },
   {
-    "topic": "索尼",
-    "type": "GAME",
-    "mentions": 3,
+    "topic": "Claude",
+    "type": "AI",
+    "mentions": 2,
     "trusted_mentions": 2,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-11-22T22:49:25.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Claude Notes"
+    ]
+  },
+  {
+    "topic": "Nvidia",
+    "type": "OTHER",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-12-05T00:58:32.000Z",
+    "sources": [
+      "Bloomberg",
+      "NYT"
+    ]
+  },
+  {
+    "topic": "索尼",
+    "type": "GAME",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 0.91,
     "resonance_score": 0.05,
     "first_seen_at": "2026-12-02T13:00:05.000Z",
     "sources": [
