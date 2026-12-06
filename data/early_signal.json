@@ -2,32 +2,34 @@
   {
     "topic": "Anthropic",
     "type": "AI",
-    "mentions": 9,
+    "mentions": 10,
     "trusted_mentions": 5,
-    "community_hits": 0,
+    "community_hits": 1,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.83,
+    "resonance_score": 1,
     "first_seen_at": "2026-11-18T22:07:41.000Z",
     "sources": [
       "Anthropic Newsroom",
       "Bloomberg",
+      "Hacker News",
       "OpenAI News",
       "SemiAnalysis",
-      "The Defiant"
+      "The Block"
     ]
   },
   {
-    "topic": "bitcoin",
+    "topic": "Bitcoin",
     "type": "CRYPTO",
-    "mentions": 9,
-    "trusted_mentions": 3,
+    "mentions": 11,
+    "trusted_mentions": 4,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.73,
+    "resonance_score": 0.78,
     "first_seen_at": "2026-11-27T14:24:21.000Z",
     "sources": [
+      "Bloomberg",
       "GitHub Trending",
       "The Block",
       "The Defiant"
@@ -61,21 +63,6 @@
     "sources": [
       "Anthropic Newsroom",
       "Claude Notes"
-    ]
-  },
-  {
-    "topic": "Nvidia",
-    "type": "OTHER",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-05T00:58:32.000Z",
-    "sources": [
-      "Bloomberg",
-      "NYT"
     ]
   },
   {
