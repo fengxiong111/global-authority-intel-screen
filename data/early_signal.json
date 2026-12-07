@@ -1,83 +1,49 @@
 [
   {
-    "topic": "Anthropic",
-    "type": "AI",
-    "mentions": 10,
-    "trusted_mentions": 5,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.83,
-    "first_seen_at": "2026-11-18T22:07:41.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Bloomberg",
-      "OpenAI News",
-      "SemiAnalysis",
-      "The Block"
-    ]
-  },
-  {
     "topic": "Bitcoin",
     "type": "CRYPTO",
     "mentions": 7,
-    "trusted_mentions": 4,
+    "trusted_mentions": 3,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.78,
+    "resonance_score": 0.73,
     "first_seen_at": "2026-11-27T14:24:21.000Z",
     "sources": [
       "Bloomberg",
       "GitHub Trending",
-      "The Block",
-      "The Defiant"
+      "The Block"
+    ]
+  },
+  {
+    "topic": "Anthropic",
+    "type": "AI",
+    "mentions": 7,
+    "trusted_mentions": 3,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.73,
+    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "OpenAI News",
+      "SemiAnalysis"
     ]
   },
   {
     "topic": "Claude",
     "type": "AI",
-    "mentions": 3,
+    "mentions": 2,
     "trusted_mentions": 2,
-    "community_hits": 1,
+    "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.73,
+    "resonance_score": 0.05,
     "first_seen_at": "2026-11-22T22:49:25.000Z",
     "sources": [
       "Anthropic Newsroom",
-      "Claude Notes",
-      "Hacker News"
-    ]
-  },
-  {
-    "topic": "科技",
-    "type": "OTHER",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.68,
-    "first_seen_at": "2026-12-03T21:25:26.000Z",
-    "sources": [
-      "Karpathy",
-      "Stratechery"
-    ]
-  },
-  {
-    "topic": "索尼",
-    "type": "GAME",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 0.91,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-02T13:00:05.000Z",
-    "sources": [
-      "PlayStation Blog",
-      "Sony Interactive"
+      "Claude Notes"
     ]
   }
 ]
