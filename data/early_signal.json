@@ -1,8 +1,26 @@
 [
   {
+    "topic": "Anthropic",
+    "type": "AI",
+    "mentions": 10,
+    "trusted_mentions": 5,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.83,
+    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Bloomberg",
+      "OpenAI News",
+      "SemiAnalysis",
+      "The Block"
+    ]
+  },
+  {
     "topic": "Bitcoin",
     "type": "CRYPTO",
-    "mentions": 9,
+    "mentions": 7,
     "trusted_mentions": 4,
     "community_hits": 0,
     "ranking_change": false,
@@ -17,20 +35,19 @@
     ]
   },
   {
-    "topic": "Anthropic",
+    "topic": "Claude",
     "type": "AI",
-    "mentions": 9,
-    "trusted_mentions": 4,
-    "community_hits": 0,
+    "mentions": 3,
+    "trusted_mentions": 2,
+    "community_hits": 1,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.78,
-    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "resonance_score": 0.73,
+    "first_seen_at": "2026-11-22T22:49:25.000Z",
     "sources": [
       "Anthropic Newsroom",
-      "OpenAI News",
-      "SemiAnalysis",
-      "The Block"
+      "Claude Notes",
+      "Hacker News"
     ]
   },
   {
@@ -46,36 +63,6 @@
     "sources": [
       "Karpathy",
       "Stratechery"
-    ]
-  },
-  {
-    "topic": "Claude",
-    "type": "AI",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-11-22T22:49:25.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Claude Notes"
-    ]
-  },
-  {
-    "topic": "Nvidia",
-    "type": "OTHER",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 0.97,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-05T00:58:32.000Z",
-    "sources": [
-      "Bloomberg",
-      "NYT"
     ]
   },
   {
