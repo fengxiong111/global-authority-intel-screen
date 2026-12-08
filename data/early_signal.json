@@ -1,5 +1,23 @@
 [
   {
+    "topic": "Anthropic",
+    "type": "AI",
+    "mentions": 9,
+    "trusted_mentions": 5,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.83,
+    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Bloomberg",
+      "OpenAI News",
+      "SemiAnalysis",
+      "The Block"
+    ]
+  },
+  {
     "topic": "Bitcoin",
     "type": "CRYPTO",
     "mentions": 7,
@@ -13,22 +31,6 @@
       "Bloomberg",
       "GitHub Trending",
       "The Block"
-    ]
-  },
-  {
-    "topic": "Anthropic",
-    "type": "AI",
-    "mentions": 7,
-    "trusted_mentions": 3,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.73,
-    "first_seen_at": "2026-11-18T22:07:41.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "OpenAI News",
-      "SemiAnalysis"
     ]
   },
   {
