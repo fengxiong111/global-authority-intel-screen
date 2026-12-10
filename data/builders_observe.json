@@ -1,5 +1,33 @@
 [
   {
+    "fetch_time": 1796889232,
+    "count": 2,
+    "titles": [
+      "GitHub 热门工具：ruflo",
+      "OpenClaw 测试版更新 2026.12.9 Beta 2"
+    ],
+    "items": [
+      {
+        "id": "ede0dac630369ce6",
+        "title": "GitHub 热门工具：ruflo",
+        "topic": "CLAUDE_CODE",
+        "source": "GitHub Trending",
+        "meaning": "模型或工具能力变了，可能影响你的工作流。",
+        "action_hint": "点开看能力边界。",
+        "urgency": "medium"
+      },
+      {
+        "id": "a474778053a1b564",
+        "title": "OpenClaw 测试版更新 2026.12.9 Beta 2",
+        "topic": "OPENCLAW",
+        "source": "OpenClaw GitHub",
+        "meaning": "工具能力边界变了，值得更新判断。",
+        "action_hint": "看 release notes。",
+        "urgency": "high"
+      }
+    ]
+  },
+  {
     "fetch_time": 1796841435,
     "count": 1,
     "titles": [
@@ -88,34 +116,6 @@
         "meaning": "工具能力边界变了，值得更新判断。",
         "action_hint": "看 release notes。",
         "urgency": "high"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1796684367,
-    "count": 2,
-    "titles": [
-      "OpenClaw 正式版更新 2026.10.35",
-      "GitHub 热门工具：Strata"
-    ],
-    "items": [
-      {
-        "id": "6e90099808f42744",
-        "title": "OpenClaw 正式版更新 2026.10.35",
-        "topic": "OPENCLAW",
-        "source": "OpenClaw GitHub",
-        "meaning": "工具能力边界变了，值得更新判断。",
-        "action_hint": "看 release notes。",
-        "urgency": "high"
-      },
-      {
-        "id": "a9bfaa21b4c24896",
-        "title": "GitHub 热门工具：Strata",
-        "topic": "APPLE",
-        "source": "GitHub Trending",
-        "meaning": "苹果产品节奏或生态接口在变，可能影响后续判断。",
-        "action_hint": "看功能与上线时间。",
-        "urgency": "medium"
       }
     ]
   }
