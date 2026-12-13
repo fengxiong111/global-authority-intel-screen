@@ -28,20 +28,5 @@
       "The Block",
       "The Defiant"
     ]
-  },
-  {
-    "topic": "Claude",
-    "type": "AI",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 0.97,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-11-22T22:49:25.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Simon Willison"
-    ]
   }
 ]
