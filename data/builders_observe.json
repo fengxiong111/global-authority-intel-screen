@@ -1,5 +1,43 @@
 [
   {
+    "fetch_time": 1797278638,
+    "count": 3,
+    "titles": [
+      "GitHub 热门工具：hyperframes",
+      "OpenClaw 正式版更新 2026.11.33",
+      "纽约时报：I Enrolled an A.I. 智能体 in College.…"
+    ],
+    "items": [
+      {
+        "id": "0f78f235cf863a2b",
+        "title": "GitHub 热门工具：hyperframes",
+        "topic": "CLAUDE_CODE",
+        "source": "GitHub Trending",
+        "meaning": "模型或工具能力变了，可能影响你的工作流。",
+        "action_hint": "点开看能力边界。",
+        "urgency": "medium"
+      },
+      {
+        "id": "2568f822265fc51d",
+        "title": "OpenClaw 正式版更新 2026.11.33",
+        "topic": "OPENCLAW",
+        "source": "OpenClaw GitHub",
+        "meaning": "工具能力边界变了，值得更新判断。",
+        "action_hint": "看 release notes。",
+        "urgency": "high"
+      },
+      {
+        "id": "bb20be177eb8e039",
+        "title": "纽约时报：I Enrolled an A.I. 智能体 in College.…",
+        "topic": "NYT",
+        "source": "NYT",
+        "meaning": "这是一个值得继续盯的变化信号。",
+        "action_hint": "点开核对原文。",
+        "urgency": "medium"
+      }
+    ]
+  },
+  {
     "fetch_time": 1797220083,
     "count": 0,
     "titles": [],
@@ -13,24 +51,6 @@
   },
   {
     "fetch_time": 1797119922,
-    "count": 1,
-    "titles": [
-      "GitHub 热门工具：LangBot"
-    ],
-    "items": [
-      {
-        "id": "3434ff8b26b29f6b",
-        "title": "GitHub 热门工具：LangBot",
-        "topic": "OPENCLAW",
-        "source": "GitHub Trending",
-        "meaning": "工具能力边界变了，值得更新判断。",
-        "action_hint": "点开看能力边界。",
-        "urgency": "high"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1797062770,
     "count": 1,
     "titles": [
       "GitHub 热门工具：LangBot"
