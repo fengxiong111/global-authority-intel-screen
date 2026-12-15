@@ -1,5 +1,33 @@
 [
   {
+    "fetch_time": 1797346643,
+    "count": 2,
+    "titles": [
+      "GitHub 热门工具：hyperframes",
+      "OpenClaw 正式版更新 2026.11.33"
+    ],
+    "items": [
+      {
+        "id": "0f78f235cf863a2b",
+        "title": "GitHub 热门工具：hyperframes",
+        "topic": "CLAUDE_CODE",
+        "source": "GitHub Trending",
+        "meaning": "模型或工具能力变了，可能影响你的工作流。",
+        "action_hint": "点开看能力边界。",
+        "urgency": "medium"
+      },
+      {
+        "id": "2568f822265fc51d",
+        "title": "OpenClaw 正式版更新 2026.11.33",
+        "topic": "OPENCLAW",
+        "source": "OpenClaw GitHub",
+        "meaning": "工具能力边界变了，值得更新判断。",
+        "action_hint": "看 release notes。",
+        "urgency": "high"
+      }
+    ]
+  },
+  {
     "fetch_time": 1797278638,
     "count": 3,
     "titles": [
@@ -42,29 +70,5 @@
     "count": 0,
     "titles": [],
     "items": []
-  },
-  {
-    "fetch_time": 1797164118,
-    "count": 0,
-    "titles": [],
-    "items": []
-  },
-  {
-    "fetch_time": 1797119922,
-    "count": 1,
-    "titles": [
-      "GitHub 热门工具：LangBot"
-    ],
-    "items": [
-      {
-        "id": "3434ff8b26b29f6b",
-        "title": "GitHub 热门工具：LangBot",
-        "topic": "OPENCLAW",
-        "source": "GitHub Trending",
-        "meaning": "工具能力边界变了，值得更新判断。",
-        "action_hint": "点开看能力边界。",
-        "urgency": "high"
-      }
-    ]
   }
 ]
