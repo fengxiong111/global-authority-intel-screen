@@ -1,5 +1,23 @@
 [
   {
+    "fetch_time": 1797506253,
+    "count": 1,
+    "titles": [
+      "GitHub 热门工具：plugins"
+    ],
+    "items": [
+      {
+        "id": "d795c39f560e8d24",
+        "title": "GitHub 热门工具：plugins",
+        "topic": "OPENAI",
+        "source": "GitHub Trending",
+        "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
+        "action_hint": "看 repo。",
+        "urgency": "medium"
+      }
+    ]
+  },
+  {
     "fetch_time": 1797482871,
     "count": 1,
     "titles": [
