@@ -3,33 +3,16 @@
     "topic": "Anthropic",
     "type": "AI",
     "mentions": 7,
-    "trusted_mentions": 3,
-    "community_hits": 1,
+    "trusted_mentions": 2,
+    "community_hits": 2,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.95,
-    "first_seen_at": "2026-11-18T22:07:41.000Z",
+    "resonance_score": 0.9,
+    "first_seen_at": "2026-12-19T00:33:19.000Z",
     "sources": [
       "Anthropic Newsroom",
-      "Bloomberg",
       "Hacker News",
       "SemiAnalysis"
-    ]
-  },
-  {
-    "topic": "科技",
-    "type": "OTHER",
-    "mentions": 3,
-    "trusted_mentions": 3,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.73,
-    "first_seen_at": "2026-12-18T20:36:27.000Z",
-    "sources": [
-      "Bloomberg",
-      "Karpathy",
-      "NYT"
     ]
   },
   {
@@ -48,18 +31,63 @@
     ]
   },
   {
-    "topic": "Bitcoin",
-    "type": "CRYPTO",
-    "mentions": 4,
+    "topic": "科技",
+    "type": "OTHER",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.68,
+    "first_seen_at": "2026-12-18T20:36:27.000Z",
+    "sources": [
+      "Karpathy",
+      "NYT"
+    ]
+  },
+  {
+    "topic": "OpenAI",
+    "type": "AI",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.68,
+    "first_seen_at": "2026-12-18T08:00:00.000Z",
+    "sources": [
+      "Bloomberg",
+      "OpenAI News"
+    ]
+  },
+  {
+    "topic": "Nvidia",
+    "type": "OTHER",
+    "mentions": 2,
     "trusted_mentions": 2,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.05,
-    "first_seen_at": "2026-12-14T07:17:34.000Z",
+    "first_seen_at": "2026-12-18T20:11:03.000Z",
     "sources": [
       "Bloomberg",
-      "The Block"
+      "NYT"
+    ]
+  },
+  {
+    "topic": "codex",
+    "type": "AI",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 0.85,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-12-18T00:00:00.000Z",
+    "sources": [
+      "OpenAI News",
+      "Simon Willison"
     ]
   }
 ]
