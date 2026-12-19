@@ -1,5 +1,23 @@
 [
   {
+    "fetch_time": 1797658863,
+    "count": 1,
+    "titles": [
+      "GitHub 热门工具：plugins"
+    ],
+    "items": [
+      {
+        "id": "d795c39f560e8d24",
+        "title": "GitHub 热门工具：plugins",
+        "topic": "OPENAI",
+        "source": "GitHub Trending",
+        "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
+        "action_hint": "看 repo。",
+        "urgency": "medium"
+      }
+    ]
+  },
+  {
     "fetch_time": 1797640404,
     "count": 1,
     "titles": [
@@ -197,24 +215,6 @@
         "source": "GitHub Trending",
         "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
         "action_hint": "看 repo。",
-        "urgency": "medium"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1797482871,
-    "count": 1,
-    "titles": [
-      "GitHub 热门工具：hyperframes"
-    ],
-    "items": [
-      {
-        "id": "0f78f235cf863a2b",
-        "title": "GitHub 热门工具：hyperframes",
-        "topic": "CLAUDE_CODE",
-        "source": "GitHub Trending",
-        "meaning": "模型或工具能力变了，可能影响你的工作流。",
-        "action_hint": "点开看能力边界。",
         "urgency": "medium"
       }
     ]
