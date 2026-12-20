@@ -1,21 +1,5 @@
 [
   {
-    "topic": "Claude",
-    "type": "AI",
-    "mentions": 5,
-    "trusted_mentions": 2,
-    "community_hits": 2,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.9,
-    "first_seen_at": "2026-12-16T11:00:00.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Hacker News",
-      "Stratechery"
-    ]
-  },
-  {
     "topic": "Anthropic",
     "type": "AI",
     "mentions": 5,
@@ -29,6 +13,22 @@
       "Anthropic Newsroom",
       "Hacker News",
       "SemiAnalysis"
+    ]
+  },
+  {
+    "topic": "Claude",
+    "type": "AI",
+    "mentions": 5,
+    "trusted_mentions": 2,
+    "community_hits": 2,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.9,
+    "first_seen_at": "2026-12-16T11:00:00.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Hacker News",
+      "Stratechery"
     ]
   },
   {
