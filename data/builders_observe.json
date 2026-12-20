@@ -1,5 +1,11 @@
 [
   {
+    "fetch_time": 1797770693,
+    "count": 0,
+    "titles": [],
+    "items": []
+  },
+  {
     "fetch_time": 1797748105,
     "count": 0,
     "titles": [],
@@ -103,34 +109,6 @@
         "source": "GitHub Trending",
         "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
         "action_hint": "看 repo。",
-        "urgency": "medium"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1797595076,
-    "count": 2,
-    "titles": [
-      "GitHub 热门工具：plugins",
-      "Watch the 2026 MLS Cup 最新 on 苹果 剧集"
-    ],
-    "items": [
-      {
-        "id": "d795c39f560e8d24",
-        "title": "GitHub 热门工具：plugins",
-        "topic": "OPENAI",
-        "source": "GitHub Trending",
-        "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
-        "action_hint": "看 repo。",
-        "urgency": "medium"
-      },
-      {
-        "id": "2436e5b84fab3c3e",
-        "title": "Watch the 2026 MLS Cup 最新 on 苹果 剧集",
-        "topic": "APPLE",
-        "source": "Apple Newsroom",
-        "meaning": "这是一个值得继续盯的变化信号。",
-        "action_hint": "点开核对原文。",
         "urgency": "medium"
       }
     ]
