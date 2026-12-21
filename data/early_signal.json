@@ -1,10 +1,27 @@
 [
   {
+    "topic": "Claude",
+    "type": "AI",
+    "mentions": 5,
+    "trusted_mentions": 3,
+    "community_hits": 1,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.95,
+    "first_seen_at": "2026-12-21T19:30:44.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Bloomberg",
+      "Claude Notes",
+      "Hacker News"
+    ]
+  },
+  {
     "topic": "Anthropic",
     "type": "AI",
-    "mentions": 8,
+    "mentions": 5,
     "trusted_mentions": 2,
-    "community_hits": 4,
+    "community_hits": 1,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.9,
@@ -13,6 +30,52 @@
       "Anthropic Newsroom",
       "Hacker News",
       "SemiAnalysis"
+    ]
+  },
+  {
+    "topic": "OpenAI",
+    "type": "AI",
+    "mentions": 3,
+    "trusted_mentions": 2,
+    "community_hits": 1,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.9,
+    "first_seen_at": "2026-12-21T14:00:00.000Z",
+    "sources": [
+      "Hacker News",
+      "NYT",
+      "OpenAI News"
+    ]
+  },
+  {
+    "topic": "Bitcoin",
+    "type": "CRYPTO",
+    "mentions": 3,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-12-21T13:01:10.000Z",
+    "sources": [
+      "Bloomberg",
+      "The Block"
+    ]
+  },
+  {
+    "topic": "Musk",
+    "type": "OTHER",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-12-21T19:58:44.000Z",
+    "sources": [
+      "Bloomberg",
+      "NYT"
     ]
   }
 ]
