@@ -1,5 +1,23 @@
 [
   {
+    "fetch_time": 1798058963,
+    "count": 1,
+    "titles": [
+      "GitHub 热门工具：Skills"
+    ],
+    "items": [
+      {
+        "id": "7a416dc4ac219bad",
+        "title": "GitHub 热门工具：Skills",
+        "topic": "CLAUDE",
+        "source": "GitHub Trending",
+        "meaning": "模型或工具能力变了，可能影响你的工作流。",
+        "action_hint": "点开看能力边界。",
+        "urgency": "medium"
+      }
+    ]
+  },
+  {
     "fetch_time": 1798039482,
     "count": 0,
     "titles": [],
@@ -130,34 +148,6 @@
         "source": "OpenClaw GitHub",
         "meaning": "工具能力边界变了，值得更新判断。",
         "action_hint": "看 release notes。",
-        "urgency": "high"
-      },
-      {
-        "id": "d3cf920b7009fa1c",
-        "title": "GitHub 热门工具：ECC",
-        "topic": "CLAUDE_CODE",
-        "source": "GitHub Trending",
-        "meaning": "模型或工具能力变了，可能影响你的工作流。",
-        "action_hint": "点开看能力边界。",
-        "urgency": "medium"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1797883832,
-    "count": 2,
-    "titles": [
-      "纽约时报：Hegseth’s 战事 on a ‘Godless’ and…",
-      "GitHub 热门工具：ECC"
-    ],
-    "items": [
-      {
-        "id": "905627a28956862d",
-        "title": "纽约时报：Hegseth’s 战事 on a ‘Godless’ and…",
-        "topic": "NYT",
-        "source": "NYT",
-        "meaning": "地缘风险在升温，可能影响市场和政策预期。",
-        "action_hint": "看是否继续升级。",
         "urgency": "high"
       },
       {
