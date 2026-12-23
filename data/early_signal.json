@@ -1,5 +1,22 @@
 [
   {
+    "topic": "Anthropic",
+    "type": "AI",
+    "mentions": 6,
+    "trusted_mentions": 3,
+    "community_hits": 1,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.95,
+    "first_seen_at": "2026-12-19T00:33:19.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Hacker News",
+      "SemiAnalysis",
+      "Simon Willison"
+    ]
+  },
+  {
     "topic": "Claude",
     "type": "AI",
     "mentions": 5,
@@ -14,22 +31,6 @@
       "Claude Notes",
       "Hacker News",
       "Simon Willison"
-    ]
-  },
-  {
-    "topic": "Anthropic",
-    "type": "AI",
-    "mentions": 5,
-    "trusted_mentions": 3,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.73,
-    "first_seen_at": "2026-12-19T00:33:19.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Bloomberg",
-      "SemiAnalysis"
     ]
   },
   {
@@ -50,31 +51,17 @@
   {
     "topic": "Bitcoin",
     "type": "CRYPTO",
-    "mentions": 3,
-    "trusted_mentions": 2,
+    "mentions": 5,
+    "trusted_mentions": 3,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.05,
+    "resonance_score": 0.1,
     "first_seen_at": "2026-12-21T13:01:10.000Z",
     "sources": [
       "Bloomberg",
-      "The Block"
-    ]
-  },
-  {
-    "topic": "Anthropic",
-    "type": "CRYPTO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-22T20:56:21.000Z",
-    "sources": [
-      "Bloomberg",
-      "The Block"
+      "The Block",
+      "The Defiant"
     ]
   }
 ]
