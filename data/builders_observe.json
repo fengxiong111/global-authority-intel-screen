@@ -1,5 +1,23 @@
 [
   {
+    "fetch_time": 1798143473,
+    "count": 1,
+    "titles": [
+      "GitHub 热门工具：orca"
+    ],
+    "items": [
+      {
+        "id": "b3fc39290eb9094b",
+        "title": "GitHub 热门工具：orca",
+        "topic": "CLAUDE_CODE",
+        "source": "GitHub Trending",
+        "meaning": "模型或工具能力变了，可能影响你的工作流。",
+        "action_hint": "点开看能力边界。",
+        "urgency": "medium"
+      }
+    ]
+  },
+  {
     "fetch_time": 1798123354,
     "count": 1,
     "titles": [
@@ -91,24 +109,6 @@
   },
   {
     "fetch_time": 1797975561,
-    "count": 1,
-    "titles": [
-      "OpenClaw 正式版更新 2026.11.34"
-    ],
-    "items": [
-      {
-        "id": "6b9105de9ee5bf75",
-        "title": "OpenClaw 正式版更新 2026.11.34",
-        "topic": "OPENCLAW",
-        "source": "OpenClaw GitHub",
-        "meaning": "工具能力边界变了，值得更新判断。",
-        "action_hint": "看 release notes。",
-        "urgency": "high"
-      }
-    ]
-  },
-  {
-    "fetch_time": 1797957145,
     "count": 1,
     "titles": [
       "OpenClaw 正式版更新 2026.11.34"

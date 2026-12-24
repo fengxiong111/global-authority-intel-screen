@@ -16,18 +16,18 @@
     ]
   },
   {
-    "topic": "科技",
-    "type": "OTHER",
-    "mentions": 2,
+    "topic": "OpenAI",
+    "type": "AI",
+    "mentions": 3,
     "trusted_mentions": 2,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.68,
-    "first_seen_at": "2026-12-24T14:00:32.000Z",
+    "first_seen_at": "2026-12-22T00:00:00.000Z",
     "sources": [
-      "Bloomberg",
-      "Karpathy"
+      "NYT",
+      "OpenAI News"
     ]
   },
   {
@@ -44,36 +44,6 @@
       "Anthropic Newsroom",
       "Claude Notes",
       "Simon Willison"
-    ]
-  },
-  {
-    "topic": "ETF",
-    "type": "CRYPTO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-24T08:25:11.000Z",
-    "sources": [
-      "The Block",
-      "The Defiant"
-    ]
-  },
-  {
-    "topic": "Bitcoin",
-    "type": "CRYPTO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 0.91,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-21T13:01:10.000Z",
-    "sources": [
-      "Bloomberg",
-      "The Block"
     ]
   }
 ]
