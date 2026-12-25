@@ -1,5 +1,23 @@
 [
   {
+    "fetch_time": 1798228578,
+    "count": 1,
+    "titles": [
+      "GitHub 热门工具：dsh-Go"
+    ],
+    "items": [
+      {
+        "id": "a7294ecacd770b34",
+        "title": "GitHub 热门工具：dsh-Go",
+        "topic": "CLAUDE_CODE",
+        "source": "GitHub Trending",
+        "meaning": "模型或工具能力变了，可能影响你的工作流。",
+        "action_hint": "点开看能力边界。",
+        "urgency": "medium"
+      }
+    ]
+  },
+  {
     "fetch_time": 1798208245,
     "count": 1,
     "titles": [
@@ -118,11 +136,5 @@
         "urgency": "medium"
       }
     ]
-  },
-  {
-    "fetch_time": 1798039482,
-    "count": 0,
-    "titles": [],
-    "items": []
   }
 ]
