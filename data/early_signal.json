@@ -2,9 +2,9 @@
   {
     "topic": "Anthropic",
     "type": "AI",
-    "mentions": 10,
+    "mentions": 11,
     "trusted_mentions": 3,
-    "community_hits": 5,
+    "community_hits": 6,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 1,
@@ -20,15 +20,14 @@
   {
     "topic": "Claude",
     "type": "AI",
-    "mentions": 5,
-    "trusted_mentions": 2,
-    "community_hits": 2,
+    "mentions": 6,
+    "trusted_mentions": 1,
+    "community_hits": 3,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.78,
+    "resonance_score": 0.73,
     "first_seen_at": "2026-12-25T06:39:55.000Z",
     "sources": [
-      "Anthropic Newsroom",
       "Claude Notes",
       "Hacker News",
       "Reddit"
@@ -47,6 +46,21 @@
     "sources": [
       "Bloomberg",
       "The Block"
+    ]
+  },
+  {
+    "topic": "Polymarket",
+    "type": "CRYPTO",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 0.97,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-12-28T02:09:09.000Z",
+    "sources": [
+      "The Block",
+      "The Defiant"
     ]
   }
 ]
