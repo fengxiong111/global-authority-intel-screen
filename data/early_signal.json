@@ -1,51 +1,50 @@
 [
   {
-    "topic": "科技",
-    "type": "OTHER",
-    "mentions": 5,
-    "trusted_mentions": 3,
-    "community_hits": 1,
+    "topic": "Anthropic",
+    "type": "AI",
+    "mentions": 9,
+    "trusted_mentions": 2,
+    "community_hits": 5,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.95,
+    "first_seen_at": "2026-12-19T00:33:19.000Z",
+    "sources": [
+      "Anthropic Newsroom",
+      "Hacker News",
+      "Reddit",
+      "SemiAnalysis"
+    ]
+  },
+  {
+    "topic": "科技",
+    "type": "OTHER",
+    "mentions": 3,
+    "trusted_mentions": 2,
+    "community_hits": 1,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.9,
     "first_seen_at": "2026-12-26T23:51:24.000Z",
     "sources": [
-      "Bloomberg",
       "Karpathy",
       "NYT",
       "Reddit"
     ]
   },
   {
-    "topic": "Anthropic",
-    "type": "AI",
-    "mentions": 8,
-    "trusted_mentions": 2,
-    "community_hits": 4,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.9,
-    "first_seen_at": "2026-12-19T00:33:19.000Z",
-    "sources": [
-      "Anthropic Newsroom",
-      "Reddit",
-      "SemiAnalysis"
-    ]
-  },
-  {
     "topic": "Claude",
     "type": "AI",
-    "mentions": 6,
+    "mentions": 4,
     "trusted_mentions": 2,
-    "community_hits": 3,
+    "community_hits": 1,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.78,
+    "resonance_score": 0.73,
     "first_seen_at": "2026-12-25T06:39:55.000Z",
     "sources": [
       "Anthropic Newsroom",
       "Claude Notes",
-      "Hacker News",
       "Reddit"
     ]
   },
@@ -56,7 +55,7 @@
     "trusted_mentions": 2,
     "community_hits": 0,
     "ranking_change": false,
-    "growth_score": 0.73,
+    "growth_score": 0.97,
     "resonance_score": 0.05,
     "first_seen_at": "2026-12-25T19:01:02.000Z",
     "sources": [
