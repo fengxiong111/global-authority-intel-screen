@@ -1,5 +1,11 @@
 [
   {
+    "fetch_time": 1798538282,
+    "count": 0,
+    "titles": [],
+    "items": []
+  },
+  {
     "fetch_time": 1798511548,
     "count": 1,
     "titles": [
@@ -122,11 +128,5 @@
         "urgency": "medium"
       }
     ]
-  },
-  {
-    "fetch_time": 1798343152,
-    "count": 0,
-    "titles": [],
-    "items": []
   }
 ]
