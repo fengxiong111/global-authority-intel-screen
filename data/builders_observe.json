@@ -1,5 +1,11 @@
 [
   {
+    "fetch_time": 1798627824,
+    "count": 0,
+    "titles": [],
+    "items": []
+  },
+  {
     "fetch_time": 1798600269,
     "count": 0,
     "titles": [],
@@ -46,23 +52,5 @@
     "count": 0,
     "titles": [],
     "items": []
-  },
-  {
-    "fetch_time": 1798446862,
-    "count": 1,
-    "titles": [
-      "GitHub 热门工具：whisper"
-    ],
-    "items": [
-      {
-        "id": "6a919c0fa0518e45",
-        "title": "GitHub 热门工具：whisper",
-        "topic": "OPENAI",
-        "source": "GitHub Trending",
-        "meaning": "这件事开始在高热源扩散，可能先于媒体成形。",
-        "action_hint": "看 repo。",
-        "urgency": "medium"
-      }
-    ]
   }
 ]
