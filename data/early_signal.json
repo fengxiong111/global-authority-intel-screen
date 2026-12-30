@@ -2,16 +2,34 @@
   {
     "topic": "Anthropic",
     "type": "AI",
-    "mentions": 4,
-    "trusted_mentions": 2,
+    "mentions": 7,
+    "trusted_mentions": 4,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
-    "resonance_score": 0.68,
+    "resonance_score": 0.78,
     "first_seen_at": "2026-12-19T00:33:19.000Z",
     "sources": [
       "Anthropic Newsroom",
+      "Bloomberg",
+      "NYT",
       "SemiAnalysis"
+    ]
+  },
+  {
+    "topic": "Bitcoin",
+    "type": "CRYPTO",
+    "mentions": 4,
+    "trusted_mentions": 3,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 1,
+    "resonance_score": 0.1,
+    "first_seen_at": "2026-12-25T19:01:02.000Z",
+    "sources": [
+      "Bloomberg",
+      "The Block",
+      "The Defiant"
     ]
   },
   {
@@ -27,36 +45,6 @@
     "sources": [
       "Anthropic Newsroom",
       "Claude Notes"
-    ]
-  },
-  {
-    "topic": "etf",
-    "type": "CRYPTO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-30T00:39:06.000Z",
-    "sources": [
-      "NYT",
-      "The Defiant"
-    ]
-  },
-  {
-    "topic": "Bitcoin",
-    "type": "CRYPTO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-25T19:01:02.000Z",
-    "sources": [
-      "Bloomberg",
-      "The Defiant"
     ]
   }
 ]
