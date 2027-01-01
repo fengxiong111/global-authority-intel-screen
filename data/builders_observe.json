@@ -1,5 +1,23 @@
 [
   {
+    "fetch_time": 1798787674,
+    "count": 1,
+    "titles": [
+      "OpenClaw 正式版更新 2026.11.36"
+    ],
+    "items": [
+      {
+        "id": "36afd30bd3211a22",
+        "title": "OpenClaw 正式版更新 2026.11.36",
+        "topic": "OPENCLAW",
+        "source": "OpenClaw GitHub",
+        "meaning": "工具能力边界变了，值得更新判断。",
+        "action_hint": "看 release notes。",
+        "urgency": "high"
+      }
+    ]
+  },
+  {
     "fetch_time": 1798762721,
     "count": 1,
     "titles": [
@@ -49,12 +67,6 @@
   },
   {
     "fetch_time": 1798627824,
-    "count": 0,
-    "titles": [],
-    "items": []
-  },
-  {
-    "fetch_time": 1798600269,
     "count": 0,
     "titles": [],
     "items": []
