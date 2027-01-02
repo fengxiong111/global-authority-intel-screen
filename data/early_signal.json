@@ -33,21 +33,6 @@
     ]
   },
   {
-    "topic": "Live Updates",
-    "type": "MACRO",
-    "mentions": 2,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2027-01-01T23:07:59.000Z",
-    "sources": [
-      "Bloomberg",
-      "NYT"
-    ]
-  },
-  {
     "topic": "Bitcoin",
     "type": "CRYPTO",
     "mentions": 2,

@@ -1,5 +1,33 @@
 [
   {
+    "fetch_time": 1798881998,
+    "count": 2,
+    "titles": [
+      "伊朗战事最新进展：科技：US, Israel Reignite…",
+      "OpenClaw 测试版更新 2027.1.1 Beta 1"
+    ],
+    "items": [
+      {
+        "id": "d3c16305207a3fdc",
+        "title": "伊朗战事最新进展：科技：US, Israel Reignite…",
+        "topic": "TECH",
+        "source": "Bloomberg",
+        "meaning": "地缘风险在升温，可能影响市场和政策预期。",
+        "action_hint": "看是否继续升级。",
+        "urgency": "high"
+      },
+      {
+        "id": "a07665b7545a9c2e",
+        "title": "OpenClaw 测试版更新 2027.1.1 Beta 1",
+        "topic": "OPENCLAW",
+        "source": "OpenClaw GitHub",
+        "meaning": "工具能力边界变了，值得更新判断。",
+        "action_hint": "看 release notes。",
+        "urgency": "high"
+      }
+    ]
+  },
+  {
     "fetch_time": 1798856476,
     "count": 1,
     "titles": [
@@ -97,12 +125,6 @@
   },
   {
     "fetch_time": 1798717737,
-    "count": 0,
-    "titles": [],
-    "items": []
-  },
-  {
-    "fetch_time": 1798689166,
     "count": 0,
     "titles": [],
     "items": []
