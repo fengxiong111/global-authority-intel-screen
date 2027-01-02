@@ -33,33 +33,33 @@
     ]
   },
   {
-    "topic": "Bitcoin",
-    "type": "CRYPTO",
-    "mentions": 3,
-    "trusted_mentions": 2,
-    "community_hits": 0,
-    "ranking_change": false,
-    "growth_score": 1,
-    "resonance_score": 0.05,
-    "first_seen_at": "2026-12-30T14:46:11.000Z",
-    "sources": [
-      "The Block",
-      "The Defiant"
-    ]
-  },
-  {
-    "topic": "Trump",
-    "type": "OTHER",
+    "topic": "Live Updates",
+    "type": "MACRO",
     "mentions": 2,
     "trusted_mentions": 2,
     "community_hits": 0,
     "ranking_change": false,
     "growth_score": 1,
     "resonance_score": 0.05,
-    "first_seen_at": "2027-01-01T10:02:01.000Z",
+    "first_seen_at": "2027-01-01T23:07:59.000Z",
     "sources": [
       "Bloomberg",
       "NYT"
+    ]
+  },
+  {
+    "topic": "Bitcoin",
+    "type": "CRYPTO",
+    "mentions": 2,
+    "trusted_mentions": 2,
+    "community_hits": 0,
+    "ranking_change": false,
+    "growth_score": 0.97,
+    "resonance_score": 0.05,
+    "first_seen_at": "2026-12-30T14:46:11.000Z",
+    "sources": [
+      "The Block",
+      "The Defiant"
     ]
   }
 ]
